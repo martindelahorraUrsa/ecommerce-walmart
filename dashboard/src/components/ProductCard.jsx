@@ -61,29 +61,6 @@ export default function ProductCard({ product }) {
           {stock === 0 && (
             <span className="product-card__stock-out">Sin stock</span>
           )}
-
-          <button
-            className={`product-card__btn ${added ? 'added' : ''}`}
-            onClick={handleAdd}
-            disabled={stock === 0}
-          >
-            {added ? (
-              <>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3">
-                  <polyline points="20 6 9 17 4 12" />
-                </svg>
-                Agregado
-              </>
-            ) : (
-              <>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-                  <line x1="12" y1="5" x2="12" y2="19" />
-                  <line x1="5" y1="12" x2="19" y2="12" />
-                </svg>
-                Agregar
-              </>
-            )}
-          </button>
         </div>
       </div>
     </article>
